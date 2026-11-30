@@ -1,28 +1,27 @@
 # Falling Notes
 
-A LUNA Add On that shows MIDI notes falling onto a piano keyboard in time with LUNA, and
-teaches you to play the piano. It has two modes, picked at the top left:
+Two LUNA Add Ons in one package:
 
-- **Display** shows your session's MIDI tracks falling onto the keys as LUNA plays. Click the
-  keys to play into the tracks, scroll to scrub, and edit the notes piano-roll style while
-  stopped.
-- **Learn** opens a lesson session of its own, so your work is never touched. It has piano
-  lessons from Beginner to Late Elementary, with finger numbers, the music written out on a
-  grand staff, practice at a slower tempo that steps up as you get it right, and tests that
-  score your playing on any MIDI keyboard.
+- **Falling Notes**, a window, shows your session's MIDI tracks falling onto a piano keyboard as LUNA
+  plays. Click the keys to play into the tracks, scroll to scrub, and edit the notes
+  piano-roll style while stopped.
+- **Piano Lessons**, a full LUNA page beside Timeline and Mixer, teaches you to play the piano in a lesson session of its own, so your work
+  is never touched. It has lessons from Beginner to Late Elementary, with finger numbers, the
+  music written out on a grand staff, practice at a slower tempo that steps up as you get it
+  right, and tests that score your playing on any MIDI keyboard.
 
-Requires LUNA 3.1.2 or later. Learn uses UA's Shape instrument (House Piano preset) for its
-piano.
+Requires LUNA 3.1.2 or later. Piano Lessons uses UA's Shape instrument (House Piano preset) for
+its piano.
 
 ## Install
 
 1. Download `falling-notes.lunaaddon` from the latest release on this repository's
    **Releases** page.
-2. Double-click the file. LUNA installs it into its Add Ons folder.
+2. Double-click the file. LUNA installs both Add Ons into its Add Ons folder.
 
 To update, install the newer `.lunaaddon` the same way.
 
-## Display
+## Falling Notes
 
 Choose **Add Ons > Windows > Falling Notes**. The window follows LUNA's playhead: play, stop,
 seek or loop in LUNA and the notes follow. A key lights while its note sounds. Falling Notes
@@ -63,11 +62,13 @@ While LUNA is stopped, the field is a piano roll:
 Each edit is one undo step in LUNA. Editing turns LUNA's **Link Edit & Play** off so the
 playhead stays put; the ⚙ menu has a button to turn it back on.
 
-## Learn
+## Piano Lessons
 
-Choosing **Learn** asks first, then closes your session and opens the lesson session, with a
-piano track playing Shape's House Piano. Choosing **Display** closes the lesson session and
-brings your session back.
+Choose **Add Ons > Apps > Piano Lessons**. Piano Lessons works only in its lesson session:
+with no session open, or with one of your own, it shows **Start Lessons**. Start Lessons opens
+the lesson session, with a piano track playing Shape's House Piano; if one of your sessions is
+open, it asks first, since that session closes. **End Lessons** closes the lesson session and
+brings your session back. Reopening the lesson session from LUNA opens it on Piano Lessons.
 
 - **Lessons**: pick a lesson by level: **Beginner**, **Elementary** and **Late Elementary**,
   from finding middle C to scales in more keys, chords, accompaniment patterns and short
@@ -91,8 +92,8 @@ brings your session back.
 ## Settings
 
 The ⚙ menu holds **Lookahead** (how many seconds of music show above the keyboard),
-**Keyboard** (fit the keyboard to the notes, or show all 88 keys; Learn always shows 88), and
-the fingering and Link Edit & Play buttons.
+**Keyboard** (Falling Notes: fit the keyboard to the notes, or show all 88 keys; Piano
+Lessons always shows 88), and the fingering and Link Edit & Play buttons.
 
 Your choices (tracks, settings, practice tempo, the last lesson) are saved with the session,
 outside LUNA's undo history. A new session starts from your last settings.
