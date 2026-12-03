@@ -35,7 +35,9 @@ sends no MIDI during playback; LUNA plays the tracks as usual.
 - **Click**: LUNA's metronome on or off.
 - **Grid**: what edits and clicks in the overview snap to. The button turns snapping off.
 - **Overview**: the strip under the keyboard shows every note of the checked tracks across the
-  session. Click or drag in it to move the playhead.
+  session. Click in it to move the playhead and both loop points there; drag across it to set LUNA's loop (looping turns
+  on, and the playhead goes to the loop's start). The loop shows over it while looping is on.
+  Drag its top edge to make it taller or shorter; double-click the edge for the default.
 
 Notes fall at a steady speed, even across tempo changes.
 
@@ -64,10 +66,10 @@ playhead stays put; the ⚙ menu has a button to turn it back on.
 
 ## Piano Lessons
 
-Choose **Add Ons > Apps > Piano Lessons**. Piano Lessons works only in its lesson session:
-with no session open, or with one of your own, it shows **Start Lessons**. Start Lessons opens
-the lesson session, with a piano track playing Shape's House Piano; if one of your sessions is
-open, it asks first, since that session closes. **End Lessons** closes the lesson session and
+Choose **Add Ons > Apps > Piano Lessons**. Piano Lessons works only in its lesson session, with
+a piano track playing Shape's House Piano. With no session open, it opens the lesson session
+right away. With one of your own open, it shows **Start Lessons**, which asks first, since your
+session closes. **End Lessons** closes the lesson session and
 brings your session back. Reopening the lesson session from LUNA opens it on Piano Lessons.
 
 - **Lessons**: pick a lesson by level: **Beginner**, **Elementary** and **Late Elementary**,
@@ -78,7 +80,9 @@ brings your session back. Reopening the lesson session from LUNA opens it on Pia
   little finger, light for the right hand and dark for the left. The ⚙ menu turns the numbers
   off and opens a diagram of both hands with the lesson's starting position.
 - **Notation**: the strip under the keyboard shows the lesson on a grand staff, with the
-  fingering, sliding past a fixed playhead. Click a note to move there; drag to move the music.
+  fingering, a page at a time: the music stays still while the playhead moves across it, and
+  the next page comes up at the end of the last bar. Click a note to move there; drag to move
+  the playhead along the page.
 - **Practice** (▶): plays the lesson at the practice tempo without changing the session's
   tempo. Each lesson starts at about 70% of its target tempo, which shows beside the practice
   tempo. Change the practice tempo with **−** and **+** (4 BPM; Shift: 1) or type it.
