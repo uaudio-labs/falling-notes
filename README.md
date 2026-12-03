@@ -1,17 +1,27 @@
 # Falling Notes
 
-Two LUNA Add Ons in one package:
+Two LUNA Add Ons in one package. Requires LUNA 3.1.2 or later. Piano Lessons uses UA's Shape
+instrument (House Piano preset) for its piano.
 
-- **Falling Notes**, a window, shows your session's MIDI tracks falling onto a piano keyboard as LUNA
-  plays. Click the keys to play into the tracks, scroll to scrub, and edit the notes
-  piano-roll style while stopped.
-- **Piano Lessons**, a full LUNA page beside Timeline and Mixer, teaches you to play the piano in a lesson session of its own, so your work
-  is never touched. It has lessons from Beginner to Late Elementary, with finger numbers, the
-  music written out on a grand staff, practice at a slower tempo that steps up as you get it
-  right, and tests that score your playing on any MIDI keyboard.
+### Falling Notes
 
-Requires LUNA 3.1.2 or later. Piano Lessons uses UA's Shape instrument (House Piano preset) for
-its piano.
+A window that shows your session's MIDI tracks falling onto a piano keyboard as LUNA plays.
+Click the keys to play into the tracks, scroll to scrub, and edit the notes piano-roll style
+while stopped. Each track has its own color, and the strip along the bottom is an overview of
+the whole song, with the part on screen marked.
+
+![Falling Notes: two MIDI tracks falling onto the keyboard, with the song overview below](screenshot-com.uaudio.falling_notes.png)
+
+### Piano Lessons
+
+A full LUNA page beside Timeline and Mixer that teaches you to play the piano, in a lesson
+session of its own, so your work is never touched. It has lessons from Beginner to Late
+Elementary, with finger numbers, the music written out on a grand staff, practice at a slower
+tempo that steps up as you get it right, and tests that score your playing on any MIDI
+keyboard. Here, a Beginner lesson (Ode to Joy, hands together) shows its notes falling onto the
+keys and written out below with finger numbers.
+
+![Piano Lessons: a Beginner lesson with falling notes and the music written out with finger numbers](screenshot-com.uaudio.piano_lessons.png)
 
 ## Install
 
